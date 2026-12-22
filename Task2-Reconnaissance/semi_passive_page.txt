@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SentryCare Local Lab</title>
+</head>
+<body>
+    <h1>SentryCare Reconnaissance Lab</h1>
+    <p>This is a locally hosted practice website.</p>
+    <p>No real patient or hospital information is used.</p>
+</body>
+</html>
